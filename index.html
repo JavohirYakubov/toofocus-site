@@ -1,5 +1,242 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/toofocus-site/style.css"><link rel="icon" href="/toofocus-site/icon.png"><title>TooFocus: Focus &amp; Move</title></head><body><main><header><img src="/toofocus-site/icon.png" alt=""><div><strong>TooFocus</strong><br><nav><a href="/toofocus-site/">Home</a><a href="/toofocus-site/privacy/">Privacy</a><a href="/toofocus-site/support/">Support</a></nav></div></header>
-<h1>Focus in blocks. Move in between.</h1>
-<p>TooFocus runs your day as a timeline of blocks for Mac and iPhone. In a work block only the apps you chose stay open; in a Health block the screen waits until you stand up and move.</p>
-<div class="card"><p>Available on the App Store for Mac and iPhone. One TooFocus Pro subscription works on both.</p></div>
-<footer>&copy; 2026 Javoxirbek Yakubov</footer></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TooFocus: Focus &amp; Move</title>
+<meta name="description" content="TooFocus runs your day as a timeline of blocks on Mac and iPhone. In a work block only the apps you chose stay open. In a Health block the screen closes so you stand up and move.">
+<meta property="og:title" content="TooFocus: focus in blocks, move in between">
+<meta property="og:description" content="A timeline of work, rest and movement for Mac and iPhone. Free for 3 days, then one payment.">
+<meta property="og:image" content="https://javohiryakubov.github.io/toofocus-site/icon.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="home.css">
+</head>
+<body data-phase="work">
+
+<header class="top">
+  <a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36">TooFocus</a>
+  <nav aria-label="Site">
+    <a href="#who">Who it is for</a>
+    <a href="#rules">What it does</a>
+    <a href="#price">Price</a>
+    <a href="#questions">Questions</a>
+    <a href="support/">Support</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Focus in blocks.<br>Move in between.</h1>
+    <p class="lede">TooFocus runs your day as a timeline on Mac and iPhone. In a work block only the apps you chose stay open. In a Health block the screen closes, so you stand up.</p>
+    <div class="cta">
+      <span class="button soon">Coming to the App Store</span>
+      <a class="quiet" href="mailto:javohir.fergana@gmail.com?subject=Tell%20me%20when%20TooFocus%20is%20out">Email me when it is out</a>
+    </div>
+    <p class="terms">Free for 3 days. Then $12.99 once, for Mac and iPhone together. No subscription.</p>
+  </div>
+
+  <div class="day" id="day">
+    <p class="ask-who" id="ask-who">Whose day is this?</p>
+    <div class="chips" role="group" aria-labelledby="ask-who"><button type="button" class="chip" data-id="developer" aria-pressed="false">Developer</button><button type="button" class="chip" data-id="student" aria-pressed="false">Student</button><button type="button" class="chip" data-id="office" aria-pressed="false">Office work</button><button type="button" class="chip" data-id="writer" aria-pressed="false">Writer</button><button type="button" class="chip" data-id="creator" aria-pressed="false">Designer or creator</button><button type="button" class="chip" data-id="sprints" aria-pressed="false">Hard to focus</button><button type="button" class="chip" data-id="language" aria-pressed="false">Language learner</button><button type="button" class="chip" data-id="athlete" aria-pressed="false">Athlete</button></div>
+    <div class="now" aria-live="polite">
+      <img id="owl" src="img/owl-focus.webp" alt="" width="132" height="132">
+      <div>
+        <p class="now-name"><span id="now-name">Focused coding</span> <span id="now-min" class="now-min">90 min</span></p>
+        <p id="now-rule" class="now-rule">Only your editor, terminal and browser open. Chat and everything else hide.</p>
+      </div>
+    </div>
+    <p class="day-name"><span id="day-name">Coding day</span>, <span id="day-len">4 h 10 min</span></p>
+    <div class="strip" id="strip" role="group" aria-label="The blocks of this timeline. Choose one to see its rule."><div class="playhead" id="playhead" aria-hidden="true"></div></div>
+    <ul class="legend">
+      <li class="only">Only these apps</li><li class="block">Block these apps</li><li class="open">All apps open</li><li class="closed">Screen closed</li><li class="media">Only a video</li>
+    </ul>
+  </div>
+</section>
+
+<section id="who" class="who">
+  <h2>Eight kinds of day, ready to start</h2>
+  <p class="intro">Each one is a set inside the app, built around how that work actually goes. Add it in one tap, then change the lengths and the apps to fit you.</p>
+  <ul class="people"><li><h3>Developer</h3><p class="field">Long coding blocks, code review</p><p>Ninety minutes with only the editor, terminal and browser. Then the screen closes for a real walk, so the next block starts fresh.</p><div class="mini" data-mini="developer" aria-hidden="true"></div><button type="button" class="link" data-id="developer">Show the Coding day timeline</button></li><li><h3>Student</h3><p class="field">Lectures, homework, exam prep</p><p>After each lecture you test yourself instead of rereading. Social apps cannot open until the round is over.</p><div class="mini" data-mini="student" aria-hidden="true"></div><button type="button" class="link" data-id="student">Show the Study session timeline</button></li><li><h3>Office work</h3><p class="field">Email, documents, meetings</p><p>Mail and chat get their own blocks, so they stop leaking into the main task. You stand up every half hour and rest your eyes.</p><div class="mini" data-mini="office" aria-hidden="true"></div><button type="button" class="link" data-id="office">Show the Office day timeline</button></li><li><h3>Writer</h3><p class="field">Articles, books, theses</p><p>Drafting and editing are kept apart: first you write without the internet, then you edit with it.</p><div class="mini" data-mini="writer" aria-hidden="true"></div><button type="button" class="link" data-id="writer">Show the Writing day timeline</button></li><li><h3>Designer or creator</h3><p class="field">Design, video, music</p><p>Look for ideas first, with everything open. Then make things only in Figma, Photoshop, Final Cut or Logic.</p><div class="mini" data-mini="creator" aria-hidden="true"></div><button type="button" class="link" data-id="creator">Show the Creative day timeline</button></li><li><h3>Hard to focus</h3><p class="field">Short rounds, good for ADHD</p><p>Fifteen minutes is easy to start. A timer outside your head gives the day a shape, and a small reward leads into the next round.</p><div class="mini" data-mini="sprints" aria-hidden="true"></div><button type="button" class="link" data-id="sprints">Show the Short focus rounds timeline</button></li><li><h3>Language learner</h3><p class="field">Words, listening, speaking</p><p>Flashcards, then a video in the new language filling the screen, then ten minutes speaking out loud with the screen closed.</p><div class="mini" data-mini="language" aria-hidden="true"></div><button type="button" class="link" data-id="language">Show the Language practice timeline</button></li><li><h3>Athlete</h3><p class="field">Home workouts, game analysis</p><p>The workout video fills the screen, so you follow it and nothing else. Water and stretching are blocks too, so they happen.</p><div class="mini" data-mini="athlete" aria-hidden="true"></div><button type="button" class="link" data-id="athlete">Show the Home workout timeline</button></li></ul>
+  <p class="intro">Your work is not here? Build your own blocks, or describe your day in a sentence and let the on-device AI lay it out.</p>
+</section>
+
+<section id="rules" class="rules">
+  <h2>Every block has one rule</h2>
+  <p class="intro">A timeline is a row of blocks. Each block has a name, a length and one of five rules, and the rule is the only thing you have to decide.</p>
+  <dl>
+    <div class="only"><dt>Only these apps</dt><dd>Pick what you need for the task. Every other app hides the moment it opens.</dd></div>
+    <div class="block"><dt>Block these apps</dt><dd>Name the few apps that pull you away. They hide; the rest of the computer works as usual.</dd></div>
+    <div class="open"><dt>All apps open</dt><dd>A plain rest. Nothing is hidden and nothing is asked of you.</dd></div>
+    <div class="closed"><dt>Screen closed</dt><dd>A Health block. The screen is covered until the break is over. On iPhone it can count your steps.</dd></div>
+    <div class="media"><dt>Only a video or picture</dt><dd>The screen shows one thing: a workout to follow, a lesson, a page to read.</dd></div>
+  </dl>
+</section>
+
+<section class="row">
+  <div class="words">
+    <h2>Build the day once, run it every morning</h2>
+    <p>Drag blocks into order on Mac, or tap them together on iPhone. A timeline can stop at the end or repeat until you stop it. Each block can have its own color, icon and start sound.</p>
+    <p>You decide how firm it is. Gentle lets you stop any time. Firm makes you wait 30 seconds first. Strict takes a typed emergency exit.</p>
+  </div>
+  <figure class="shot"><img src="img/mac-timelines.webp" alt="The Timelines window on Mac: six colored blocks in a row, the library of blocks below, and the rules for the timeline on the right." width="1800" height="1161" loading="lazy"></figure>
+</section>
+
+<section class="row">
+  <div class="words">
+    <h2>A break that closes the screen</h2>
+    <p>A Health block is not a reminder you can wave away. On Mac it covers the screen for the length of the break. On iPhone it waits while you stand up, stretch or walk.</p>
+    <p>If you truly cannot stop, there is a Skip break button. Skipping ends your streak for the day, which is usually reason enough to stand up.</p>
+  </div>
+  <div class="pair">
+    <figure class="shot"><img src="img/mac-break.webp" alt="The Mac break screen: the owl, the name of the exercise and a ring counting down 1 minute 27 seconds." width="1600" height="1000" loading="lazy"></figure>
+    <figure class="shot phone"><img src="img/ios-break.webp" alt="The iPhone break screen during a Pull-ups block." width="660" height="1434" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="row">
+  <div class="words">
+    <h2>Describe your day, get a timeline</h2>
+    <p>Write “Workday from 9 to 1: email first, then reports, a short walk every hour” and Apple Intelligence lays out the blocks. You can change every one of them afterwards.</p>
+    <p>It runs on the device. It needs macOS 26 or iOS 26 on a device that supports Apple Intelligence.</p>
+  </div>
+  <figure class="shot"><img src="img/mac-ai.webp" alt="The AI timeline builder on Mac with a list of sample prompts." width="1200" height="1097" loading="lazy"></figure>
+</section>
+
+<section class="row both">
+  <div class="words">
+    <h2>The timer stays in view</h2>
+    <p>On Mac it lives in the menu bar, with the next block, today's work blocks against your goal, and your streak. On iPhone it sits on the Lock Screen and in the Dynamic Island.</p>
+    <p>One purchase opens both apps with the same Apple Account. Timelines are kept on each device separately.</p>
+  </div>
+  <div class="pair">
+    <figure class="shot"><img src="img/mac-menu.webp" alt="The TooFocus menu on Mac: a ring showing 16 minutes 33 seconds left in Write code, the next block, and today's numbers." width="640" height="1571" loading="lazy"></figure>
+    <figure class="shot phone"><img src="img/ios-running.webp" alt="The iPhone Today screen with the same timeline running." width="660" height="1434" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="row">
+  <div class="words">
+    <h2>See where the week went</h2>
+    <p>Time per block, work against rest, breaks taken, how often a blocked app tried to open, and how many days in a row you kept your breaks.</p>
+    <p>The numbers come from the blocks you ran. Nothing is tracked in the background.</p>
+  </div>
+  <figure class="shot"><img src="img/mac-stats.webp" alt="The Stats window on Mac: 18 hours 35 minutes in blocks this week, split by block." width="1600" height="1032" loading="lazy"></figure>
+</section>
+
+<section class="private">
+  <h2>What TooFocus knows about you</h2>
+  <p class="big">Nothing leaves your device.</p>
+  <ul>
+    <li>No account, no analytics, no ads.</li>
+    <li>Timelines, blocks and stats are files on your Mac and iPhone.</li>
+    <li>On iPhone, Apple keeps your list of apps. TooFocus never sees which apps you use.</li>
+    <li>The AI builder runs on the device.</li>
+  </ul>
+  <p><a href="privacy/">Read the privacy policy</a></p>
+</section>
+
+<section id="price" class="price">
+  <img src="img/owl-done.webp" alt="" width="150" height="150" loading="lazy">
+  <div>
+    <h2>One price, paid once</h2>
+    <p class="amount">$12.99</p>
+    <p>Try everything free for 3 days first. Nothing is charged when the trial ends. If you keep it, one payment unlocks TooFocus on Mac and iPhone, with no subscription.</p>
+    <p class="fine">$12.99 is the launch price in the US App Store; it will be $19.99 later. Refunds are handled by Apple.</p>
+  </div>
+</section>
+
+<section id="questions" class="questions">
+  <h2>Questions</h2>
+  <details><summary>What does it need permission for?</summary><p>On iPhone, Screen Time, so it can cover the apps outside a block, and Motion &amp; Fitness if you use walking breaks. On Mac it hides apps; it never quits them, so nothing unsaved is lost.</p></details>
+  <details><summary>What if I really need a blocked app?</summary><p>In Gentle, stop the timeline any time. In Firm, wait 30 seconds. In Strict, use the emergency exit and type the phrase it shows. There is always a way out.</p></details>
+  <details><summary>Does the Mac check that I moved?</summary><p>No. On Mac a Health block closes the screen for a set time. On iPhone it can count steps.</p></details>
+  <details><summary>What happens after the 3 days?</summary><p>You can still open the app and see everything you made. Starting a timeline asks for the one-time purchase. Nothing is deleted.</p></details>
+  <details><summary>Which systems and languages?</summary><p>macOS 14 or later and iOS 17.2 or later. English, Uzbek, Russian, Chinese, Japanese, German, French, Spanish, Portuguese, Korean and Turkish.</p></details>
+  <p class="ask">Something missing? <a href="mailto:javohir.fergana@gmail.com?subject=TooFocus%20idea">Tell me what you need</a>. TooFocus is made by one person and every message is read.</p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <span>&copy; 2026 Javoxirbek Yakubov</span>
+  <nav aria-label="Footer"><a href="privacy/">Privacy</a><a href="support/">Support</a><a href="mailto:javohir.fergana@gmail.com">Contact</a></nav>
+</footer>
+
+<script>
+(function () {
+  var days = [{"id": "developer", "day": "Coding day", "blocks": [["Focused coding", 90, "only", "Only your editor, terminal and browser open. Chat and everything else hide."], ["Long walk", 15, "closed", "The screen closes for 15 minutes. Go outside."], ["Code review", 30, "only", "Editor, browser and Slack. Nothing else."], ["Coffee break", 10, "open", "Every app is open."], ["Focused coding", 90, "only", "Only your editor, terminal and browser open. Chat and everything else hide."], ["Long walk", 15, "closed", "The screen closes for 15 minutes. Go outside."]]}, {"id": "student", "day": "Study session", "blocks": [["Lecture", 25, "only", "Browser, notes and your books. Nothing else opens."], ["Rest", 5, "open", "Every app is open."], ["Test yourself", 20, "only", "Only your notes: write down what you remember."], ["Walk", 5, "closed", "The screen closes. Stand up and walk."]]}, {"id": "office", "day": "Office day", "blocks": [["Email and chats", 20, "only", "Mail, Slack, Teams, calendar and the browser."], ["Main task", 25, "block", "Mail, chat and social apps hide. Everything else works."], ["Walk", 5, "closed", "The screen closes. Stand up and walk."], ["Main task", 25, "block", "Mail, chat and social apps hide. Everything else works."], ["Eye break", 1, "closed", "One minute with the screen closed. Look far away."], ["Main task", 25, "block", "Mail, chat and social apps hide. Everything else works."], ["Walk", 5, "closed", "The screen closes. Stand up and walk."], ["Email and chats", 20, "only", "Mail, Slack, Teams, calendar and the browser."]]}, {"id": "writer", "day": "Writing day", "blocks": [["Write", 45, "only", "Only your writing app. No browser."], ["Walk", 5, "closed", "The screen closes. Stand up and walk."], ["Write", 45, "only", "Only your writing app. No browser."], ["Rest", 5, "open", "Every app is open."], ["Edit", 25, "only", "Your writing app and the browser, for checking facts."]]}, {"id": "creator", "day": "Creative day", "blocks": [["Look for ideas", 15, "open", "Every app is open. Collect references."], ["Create", 50, "only", "Only your creative apps open."], ["Walk", 5, "closed", "The screen closes. Stand up and walk."], ["Create", 50, "only", "Only your creative apps open."], ["Walk", 5, "closed", "The screen closes. Stand up and walk."]]}, {"id": "sprints", "day": "Short focus rounds", "blocks": [["Short task", 15, "block", "Distracting apps hide. Everything else works."], ["Move", 3, "closed", "The screen closes. Move for a minute."], ["Short task", 15, "block", "Distracting apps hide. Everything else works."], ["Small reward", 5, "open", "Every app is open. You earned it."]]}, {"id": "language", "day": "Language practice", "blocks": [["Vocabulary", 15, "only", "Anki, notes and the browser."], ["Listening", 20, "media", "The screen shows only your video."], ["Speak out loud", 10, "closed", "The screen closes. Say it out loud."], ["Rest", 5, "open", "Every app is open."]]}, {"id": "athlete", "day": "Home workout", "blocks": [["Workout video", 20, "media", "The screen shows only your workout video."], ["Drink water", 1, "closed", "One minute with the screen closed."], ["Stretching", 10, "closed", "The screen closes. Stretch for five minutes."]]}];
+  var phase = { only: 'work', block: 'work', media: 'work', open: 'rest', closed: 'move' };
+  var owlFor = { work: 'focus', rest: 'rest', move: 'move' };
+  var $ = function (id) { return document.getElementById(id); };
+  var strip = $('strip'), head = $('playhead'), owl = $('owl');
+  var day, starts, total, minute = 0, current = -1;
+  var playing = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  ['focus', 'rest', 'move'].forEach(function (p) { new Image().src = 'img/owl-' + p + '.webp'; });
+
+  function length(m) { var h = Math.floor(m / 60), r = m % 60; return (h ? h + ' h ' : '') + (r ? r + ' min' : '').trim(); }
+
+  function load(id, keepPlaying) {
+    day = days.filter(function (d) { return d.id === id; })[0];
+    starts = []; total = 0;
+    Array.prototype.slice.call(strip.querySelectorAll('.blk')).forEach(function (el) { el.remove(); });
+    day.blocks.forEach(function (b, i) {
+      starts.push(total); total += b[1];
+      var el = document.createElement('button');
+      el.type = 'button'; el.className = 'blk ' + b[2]; el.style.flexGrow = b[1];
+      el.setAttribute('aria-label', b[0] + ', ' + length(b[1]));
+      el.innerHTML = '<span>' + b[0] + '</span><small>' + b[1] + ' min</small>';
+      el.addEventListener('click', function () { minute = starts[i]; playing = false; current = -1; show(); });
+      strip.insertBefore(el, head);
+    });
+    $('day-name').textContent = day.day; $('day-len').textContent = length(total);
+    Array.prototype.forEach.call(document.querySelectorAll('.chip'), function (c) { c.setAttribute('aria-pressed', c.dataset.id === id ? 'true' : 'false'); });
+    minute = 0; current = -1; if (keepPlaying === false) playing = false;
+    show();
+  }
+
+  function show() {
+    var i = day.blocks.length - 1;
+    while (i > 0 && minute < starts[i]) i--;
+    // The playhead follows the real width of the blocks, which have a minimum size.
+    var els = strip.querySelectorAll('.blk'), el = els[i], b = day.blocks[i];
+    var into = Math.min(1, (minute - starts[i]) / b[1]);
+    head.style.left = (el.offsetLeft + el.offsetWidth * into) + 'px';
+    if (i === current) return;
+    current = i;
+    $('now-name').textContent = b[0]; $('now-min').textContent = length(b[1]); $('now-rule').textContent = b[3];
+    owl.src = 'img/owl-' + owlFor[phase[b[2]]] + '.webp';
+    document.body.dataset.phase = phase[b[2]];
+    Array.prototype.forEach.call(els, function (e, n) { e.classList.toggle('on', n === i); });
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-id]'), function (c) {
+    c.addEventListener('click', function () {
+      load(c.dataset.id);
+      if (c.classList.contains('link')) $('day').scrollIntoView({ block: 'center' });
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-mini]'), function (m) {
+    days.filter(function (d) { return d.id === m.dataset.mini; })[0].blocks.forEach(function (b) {
+      var s = document.createElement('span'); s.className = b[2]; s.style.flexGrow = b[1]; m.appendChild(s);
+    });
+  });
+
+  var last = null;
+  function tick(now) {
+    if (playing && last !== null) {
+      minute += (now - last) / 1000 * (total / 24);   // one timeline in 24 seconds
+      if (minute >= total) minute = 0;
+      show();
+    }
+    last = now;
+    requestAnimationFrame(tick);
+  }
+  load('developer');
+  window.addEventListener('resize', function () { current = -1; show(); });
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
